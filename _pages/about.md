@@ -17,7 +17,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I support research groups in managing their data and computational workflows following best practices like the FAIR principles. I work as a Data Steward in the [Central Data Hub](https://greenrobust.de/cdh-central-data-hub/) of the Cluster of Excellence [GreenRobust](https://greenrobust.de) at the [Centre for Organismal Studies](https://www.cos.uni-heidelberg.de), [Heidelberg University](https://www.uni-heidelberg.de), and have worked on scientific computing and research data in the life sciences, bioinformatics, and biodiversity informatics since 2004.
+I support research groups in managing their data and computational workflows following best practices like the FAIR principles. I work as a Data Steward in the [Central Data Hub](https://greenrobust.de/cdh-central-data-hub/) of the Cluster of Excellence [GreenRobust](https://greenrobust.de) at the [Centre for Organismal Studies](https://www.cos.uni-heidelberg.de), [Heidelberg University](https://www.uni-heidelberg.de), and have worked on research data management in the life sciences (bioinformatics and biodiversity informatics) since 2007.
 
 **Areas of expertise**
 
@@ -28,7 +28,7 @@ I support research groups in managing their data and computational workflows fol
 
 **Communities**
 
-- [DataPLANT](https://www.nfdi4plants.org/): participating in the [Data Steward Circle](https://www.nfdi4plants.org/events/datasteward-circle/30-09-2026/) and in community events, the project itself is part of the German National Research Data Infrastructure (NFDI), providing the tools and standards used in GreenRobust.
+- [DataPLANT](https://www.nfdi4plants.org/): participating in the [Data Steward Circle](https://www.nfdi4plants.org/events/datasteward-circle/) and in community events, the project itself is part of the German National Research Data Infrastructure (NFDI), providing the tools and standards used in GreenRobust.
 - [Research Data Management Community](https://elixir-europe.org/communities/research-data-management) (ELIXIR): currently contributing to the [Data Stewardship Handbook](https://elixir-europe.github.io/ds-handbook/) with guidelines for data stewards on making computational workflows FAIR.
 - [FAIR Computational Workflows Working Group](https://workflows.community/groups/fair/), Workflows Community Initiative (WCI): contributed to the discussions and the recently-published [guidelines](https://doi.org/10.1038/s41597-025-04451-9) on applying the FAIR Principles to computational workflows, will also attend the [Dagstuhl Seminar](https://www.dagstuhl.de/27411) proposed by the working group.
 
